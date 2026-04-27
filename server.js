@@ -3,21 +3,31 @@ const path = require('path');
 const fs = require('fs');
 
 const app = express();
-const PORT = 3000;
+const PORT = process.env.PORT || 3000;
 
-// Teeninda staatilisi faile (style.css, app.js, images)
-app.use(express.static(path.join(__dirname)));
-
-// Seadista EJS template engine
 app.set('view engine', 'ejs');
-app.set('views', path.join(__dirname));
 
-// Pealeht
-app.get('/', (req, res) => {
-    const profile = JSON.parse(fs.readFileSync(path.join(__dirname, 'profile.json'), 'utf8'));
-    res.render('index', { profile });
+app.use(express.static(path.join(__dirname, 'public')));
+
+app.get('/', (request, response) => {
+
+    const jsonFilePath = path.join(__dirname, 'profile.json');
+    
+    fs.readFile(jsonFilePath, (error, dataFromFile) => {
+        if(error) {
+            console.error('Failed to read from file', error);
+            return response.status(500).send('Failed to read from file.');
+        }
+
+        const jsonData = JSON.parse(dataFromFile);
+        response.render('index', { profile: profile} );
+        
+
+    })
+
 });
 
+
 app.listen(PORT, () => {
-    console.log(`Server töötab: http://localhost:${PORT}`);
+    console.log('Server is running on port: ' + PORT);
 });

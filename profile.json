@@ -1,7 +1,39 @@
 {
   "firstName": "Karl-Mihkel",
   "lastName": "Kuru",
+  "subtitle": "Production specialist",
   "email": "myemail@gmail.com",
   "address": "123 Street Name, City",
-  "phone": "+372 555666777"
+  "phone": "+372 555666777",
+  "profile": "Tincidunt eget at, in nibh id felis, Morbi In consectetur urna. Quisque turpis massa Donec dui amet, nisl. at, Vestibulum. Fauicbus sit vitae tempor dolor tincidunt in maximus non at quam sit Ut elit odio dolor Ut in id tincidunt id facilisis sit.",
+  "experience": [
+    {
+      "title": "Job 1",
+      "description": "Sed tincidunt sed ex amet, ex placerat maximus odio sit viverra nisl. nibh urna ipsum ex orci tincidunt ex libero, nisl."
+    },
+    {
+      "title": "Job 2",
+      "description": "Sed tincidunt sed ex amet, ex placerat maximus odio sit viverra nisl. nibh urna ipsum ex orci tincidunt ex libero, nisl."
+    }
+  ],
+  "expertise": [
+    {
+      "title": "Professional",
+      "description": "Nunc ipsum non amet, amet, est. dignissim, Praesent ullamcorper diam quis maximus placerat. sollicitudin. orci tincidunt."
+    },
+    {
+      "title": "Technical",
+      "description": "Nunc ipsum non amet, amet, est. dignissim, Praesent ullamcorper diam quis maximus placerat. sollicitudin. orci tincidunt."
+    }
+  ],
+  "education": [
+    {
+      "title": "School 1",
+      "description": "Venenatis ullamcorper ex adipiscing odio eu libero, diam risus porta Sed elit orci ex. Nam elit. ex non, sed placerat."
+    },
+    {
+      "title": "School 2",
+      "description": "Venenatis ullamcorper ex adipiscing odio eu libero, diam risus porta Sed elit orci ex. Nam elit. ex non, sed placerat."
+    }
+  ]
 }
