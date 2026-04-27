@@ -20,7 +20,7 @@ app.get('/', (request, response) => {
         }
 
         const jsonData = JSON.parse(dataFromFile);
-        response.render('index', { profile: profile} );
+        response.render('index', { profile: jsonData} );
         
 
     })
